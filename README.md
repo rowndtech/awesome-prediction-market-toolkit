@@ -698,6 +698,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
+- **[ROWNDTECH](https://rowndtech.com)**: Live temperature for 81 airports, updated every minute, with the day's high and low, via REST API and a dashboard.
+  Shows where an airport's temperature is between the official reports that weather markets settle on.
+  - **Best for:** following an airport's temperature minute by minute between official reports.
+  - **Team:** ROWNDTECH (the submitter is on the team).
+  - **Pricing:** paid plans with a 3-day free trial.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 - **[PMXT](https://github.com/qoery-com/pmxt)**: Open-source unified API and SDK ("the ccxt for prediction markets") giving one consistent interface across 13+ venues including Polymarket and Kalshi, hosted or self-hosted, with Python/TypeScript SDKs and an MCP integration for agents.
   - **Best for:** developers who want one client instead of integrating each venue's API separately.
   - **Team:** maintained by the pmxt-dev org; no individual credited.
